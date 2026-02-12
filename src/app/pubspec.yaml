@@ -1,0 +1,119 @@
+name: shopping_mobile
+description: "Shopping Mobile App - Unique and Futuristic Design"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_bloc: ^8.1.3
+  bloc: ^8.1.2
+
+  # Dependency Injection
+  get_it: ^7.6.0
+  injectable: ^2.3.2
+
+  # Networking
+  dio: ^5.3.3
+
+  # Local Storage
+  shared_preferences: ^2.2.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Navigation
+  go_router: ^12.1.0
+
+  # Audio (Optional for UI sounds)
+  just_audio: ^0.9.35
+
+  # UI Components
+  flutter_animate: ^4.2.0
+  cached_network_image: ^3.3.0
+  shimmer: ^3.0.0
+  carousel_slider: ^4.2.1 # Added for shopping banners
+  badges: ^3.1.2 # Added for cart badge
+
+  # Utilities
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+  equatable: ^2.0.5
+  dartz: ^0.10.1
+  intl: ^0.20.2
+  uuid: ^4.2.1
+  logger: ^2.0.2
+
+  # Secure Storage
+  flutter_secure_storage: ^9.0.0
+
+  # Localization
+  easy_localization: ^3.0.3
+
+  # File System
+  path_provider: ^2.1.1
+
+  # URL Launcher
+  url_launcher: ^6.1.14
+  google_fonts: ^8.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+  # Code Generation
+  build_runner: ^2.4.6
+  freezed: ^2.4.1
+  json_serializable: ^6.7.1
+  injectable_generator: ^2.4.1
+
+  # Testing
+  bloc_test: ^9.1.4
+  mocktail: ^1.0.0
+
+  # App Icon Generator
+  flutter_launcher_icons: ^0.13.1
+
+  # Native Splash Screen
+  flutter_native_splash: ^2.3.6
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+
+flutter_native_splash:
+  color: "#000000"
+  image: "assets/icon/app_icon.png"
+  android: true
+  ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/common/
+    - assets/images/splash/
+    - assets/images/login/
+    - assets/images/home/
+    - assets/images/products/
+    - assets/images/banners/
+    - assets/images/categories/
+    - assets/images/cart/
+    - assets/images/profile/
+    - assets/images/icons/
+    - assets/translations/
+
